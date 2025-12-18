@@ -1,0 +1,62 @@
+# Visual Studio cache and user-specific files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build results
+x64/
+x86/
+Debug/
+Release/
+bin/
+obj/
+ipch/
+
+# Intermediate files
+*.obj
+*.pdb
+*.log
+*.ilk
+*.pch
+*.pdb
+*.idb
+*.tlog
+*.cache
+*.psess
+*.vsp
+*.vspscc
+*.opensdf
+*.sdf
+*.cachefile
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+*.bak
+
+# CMake (if used)
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# Packages
+packages/
+*.nupkg
+*.snupkg
+
+# OS junk
+Thumbs.db
+ehthumbs.db
+.DS_Store
+desktop.ini
+
+# Backup files
+*.old
+*.orig
+*.save
+*.swp
+*.swo
