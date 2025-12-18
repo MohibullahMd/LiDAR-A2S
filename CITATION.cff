@@ -1,7 +1,12 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite the following work."
+message: "If you use this software, please cite the following article."
 
-title: "RecordLiDAR-Kinect: Multi-LiDAR and Kinect v2 Acquisition Software"
+title: "LiDAR-A2S (2D LiDAR Ankle-to-Skeleton) Acquisition Software"
+
+version: 1.0.0
+date-released: 2026-01-09
+license: MIT
+url: https://github.com/MohibullahMd/LiDAR-A2S
 
 authors:
   - family-names: Mohibullah
@@ -11,16 +16,37 @@ authors:
       Department of Computer Science and Engineering, Comilla University, Bangladesh
     orcid: https://orcid.org/0000-0002-9647-0124
 
-version: 1.0.0
-date-released: 2025-01-01
-
-license: MIT
-
 preferred-citation:
   type: article
+  title: "LiDAR-A2S: A Multi-View Ankle-Level 2D LiDAR Dataset with Synchronized 3D Skeleton Annotations for Privacy-Preserving Human Motion Analysis"
+  journal: Scientific Data
   authors:
     - family-names: Mohibullah
       given-names: Md
-  title: "Privacy-Preserving 3D Human Skeleton Reconstruction from Ankle-Level 2D LiDAR Using Deep Learning"
-  journal: Neurocomputing
-  doi: 10.1016/j.neucom.2025.131862
+    - family-names: Suzuki
+      given-names: Ryota
+    - family-names: Kobayashi
+      given-names: Yoshinori
+  note: "citation to be updated upon publicatio"
+
+references:
+  - type: article
+    title: "Privacy-Preserving 3D Human Skeleton Reconstruction from Ankle-Level 2D LiDAR Using Deep Learning"
+    journal: Neurocomputing
+    doi: 10.1016/j.neucom.2025.131862
+    authors:
+      - family-names: Mohibullah
+        given-names: Md
+      - family-names: Suda
+        given-names: Yusuke
+      - family-names: Hironaka
+        given-names: Yuhei
+      - family-names: Miyawaki
+        given-names: Takuma
+      - family-names: Suzuki
+        given-names: Ryota
+      - family-names: Hasan
+        given-names: Mahmudul
+      - family-names: Kobayashi
+        given-names: Yoshinori
+

@@ -4,7 +4,7 @@ Software for recording **ankle-level 2D LiDAR data** and **Kinect v2–based 3D 
 
 This repository contains the C++ acquisition software used to collect the dataset described in:
 
-> _[Title:LiDAR-A2S: A Multi-View Ankle-Level 2D LiDAR Dataset with Synchronized 3D Human Skeleton Annotations]_
+> _[Title:LiDAR-A2S: A Multi-View Ankle-Level 2D LiDAR Dataset with Synchronized 3D Skeleton Annotations for Privacy-Preserving Human Motion Analysis]_
 
 The program:
 - Connects to **four Hokuyo URG / UTM-30LX 2D LiDAR sensors**
@@ -31,11 +31,12 @@ The Kinect RGB stream is used internally for skeleton tracking and spatial align
 
 ```text
 recording_output/
-├── skeleton3d_image_black_demo/   # 2D skeletons rendered on black background
-├── skeleton3d_text/               # 3D joint coordinates (per-frame .txt)
-├── lidar_text/                    # (Optional) Raw LiDAR distance logs
-└── color_image/                   # Internal Kinect frames (used during acquisition only, not released)
-
+├── skeleton3d_image/        # 2D skeleton visualizations rendered on a black background
+├── skeleton3d_text/         # Per-frame 3D skeletal joint coordinates (.txt)
+├── lidar1_text/             # LiDAR sensor 1 distance measurements (per frame)
+├── lidar2_text/             # LiDAR sensor 2 distance measurements (per frame)
+└── color_image/             # (Internal use only) Kinect RGB frames used during acquisition
+                             # for sensor matching; not included in the public release
 
 ---
 ## 2. Repository Structure

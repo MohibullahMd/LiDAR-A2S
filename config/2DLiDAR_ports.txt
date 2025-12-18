@@ -1,0 +1,59 @@
+# ============================================================================
+# LiDAR Serial Port Configuration File
+# ============================================================================
+# 
+# Dataset: LiDAR-A2S (2D LiDAR Ankle-to-Skeleton)
+# Sensor type: Hokuyo UTM-30LX 2D LiDAR
+# Operating system: Windows 10
+# Mounting height: 15 cm above ground (ankle level)
+# 
+# ============================================================================
+# EXPERIMENTAL SETUP
+# ============================================================================
+# Walking corridor dimensions: 2.5 m × [width] m
+# LiDAR arrangement: Rectangular configuration around walking area
+# Total sensors: 4 (Front, Left, Back, Right stations)
+# Synchronization: Hardware-triggered at 30 Hz with Kinect v2
+ 
+# ============================================================================
+# COM PORT ASSIGNMENTS
+# ============================================================================
+# 
+# ---------- FRONT-LEFT CONFIGURATION ----------
+# 
+# LiDAR_1 = COM12   # Front station LiDAR
+#   - Mounting: Ankle level (15 cm)
+#   - Location: Co-located with front Kinect v2
+#   - Lateral distance from walking path: 0 m
+#   - Purpose: Primary frontal view of participant approach
+# 
+# LiDAR_2 = COM11   # Left-side LiDAR
+#   - Mounting: Ankle level (15 cm)
+#   - Location: 6 m lateral from walking path (left side)
+#   - Purpose: Side view for gait analysis
+# 
+# ---------- BACK-RIGHT CONFIGURATION ----------
+# 
+# LiDAR_3 = COM13   # Back station LiDAR
+#   - Mounting: Ankle level (15 cm)
+#   - Location: Opposite to front station
+#   - Lateral distance from walking path: 0 m
+#   - Purpose: Rear view of participant departure
+# 
+# LiDAR_4 = COM14   # Right-side LiDAR
+#   - Mounting: Ankle level (15 cm)
+#   - Location: 6 m lateral from walking path (right side)
+#   - Purpose: Side view for bilateral gait symmetry analysis
+#
+# ============================================================================
+# IMPORTANT NOTES
+# ============================================================================
+# 1. COM port numbers are machine-dependent
+#    - On different computers, ports may be assigned differently
+#    - Use Windows Device Manager to verify port assignments
+#
+# ============================================================================
+# FILE USAGE
+# ============================================================================
+# This file is for documentation purposes only.
+# The actual port configuration in software should reference this mapping.
