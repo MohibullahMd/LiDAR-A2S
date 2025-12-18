@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the following work."
+
+title: "RecordLiDAR-Kinect: Multi-LiDAR and Kinect v2 Acquisition Software"
+
+authors:
+  - family-names: Mohibullah
+    given-names: Md
+    affiliation: >
+      Graduate School of Science and Engineering, Saitama University, Japan;
+      Department of Computer Science and Engineering, Comilla University, Bangladesh
+    orcid: https://orcid.org/0000-0002-9647-0124
+
+version: 1.0.0
+date-released: 2025-01-01
+
+license: MIT
+
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Mohibullah
+      given-names: Md
+  title: "Privacy-Preserving 3D Human Skeleton Reconstruction from Ankle-Level 2D LiDAR Using Deep Learning"
+  journal: Neurocomputing
+  doi: 10.1016/j.neucom.2025.131862
