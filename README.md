@@ -52,12 +52,13 @@ recording_output/
 ├── lidar1_text/          # LiDAR sensor 1 measurements
 ├── lidar2_text/          # LiDAR sensor 2 measurements
 └── color_image/          # Kinect RGB frames used internally
-
-
+```
 
 ---
+
 ## 2. Repository Structure
 
+```text
 LiDAR-A2S/
 ├── src/
 │   ├── RecordLiDARKinect.cpp
@@ -72,6 +73,9 @@ LiDAR-A2S/
 ├── README.md
 ├── LICENSE
 └── CITATION.cff
+```
+
+---
 
 ## 3. Dependencies
 
